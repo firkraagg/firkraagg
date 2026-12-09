@@ -15,8 +15,8 @@
 ## 🚀 Technologies I Work With
 
 <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,html,css,js,bootstrap,dotnet,wordpress,mysql,rabbitmq,docker,azure,git,idea,webstorm,visualstudio,vscode&perline=5" />
+  <a href="https://go-skill-icons.vercel.app/">
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=c,cpp,cs,java,python,html,css,javascript,bootstrap,react,dotnet,flask,django,wordpress,mysql,postgresql,rabbitmq,docker,azure,git,githubactions,sonarqube,idea,webstorm,visualstudio,vscode&perline=5&theme=dark" />
   </a>
 </p>
 
